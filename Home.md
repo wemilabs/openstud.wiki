@@ -1,1 +1,1 @@
-Welcome to the openstud wiki!
+Welcome to the OpenStud wiki!
